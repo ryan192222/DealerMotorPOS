@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/12/06 19:01:40.000.574,=C:\Users\ANANDA RYAN HIDAYAH\OneDrive\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/12/06 19:02:44.000.801,C:\Users\ANANDA RYAN HIDAYAH\OneDrive\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\POS\UMain.dfm</Transaction>
+    <Transaction>2025/12/06 19:02:44.000.801,C:\Users\ANANDA RYAN HIDAYAH\OneDrive\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\POS\UMain.pas</Transaction>
+    <Transaction>2025/12/06 19:09:09.000.653,C:\Users\ANANDA RYAN HIDAYAH\OneDrive\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\POS\Project1.dproj</Transaction>
+    <Transaction>2025/12/06 19:32:54.000.168,=C:\POS\Unit1.pas</Transaction>
+    <Transaction>2025/12/06 19:41:51.000.014,C:\POS\Unit1.pas=C:\POS\UMasterData.pas</Transaction>
+    <Transaction>2025/12/06 19:41:51.000.014,C:\POS\Unit1.dfm=C:\POS\UMasterData.dfm</Transaction>
+    <Transaction>2025/12/06 19:46:47.000.346,=C:\POS\Unit1.pas</Transaction>
+    <Transaction>2025/12/20 20:07:19.659,C:\POS\UDM.dfm=C:\POS\Unit1.dfm</Transaction>
+    <Transaction>2025/12/20 20:07:19.659,C:\POS\UDM.pas=C:\POS\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>

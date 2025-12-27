@@ -1,0 +1,38 @@
+unit UMain;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.Menus, Vcl.ComCtrls;
+
+type
+  TfrmMain = class(TForm)
+    MainMenu1: TMainMenu;
+    MasterData1: TMenuItem;
+    ransaksiData1: TMenuItem;
+    Reporting1: TMenuItem;
+    Barang1: TMenuItem;
+    Supplier1: TMenuItem;
+    Customer1: TMenuItem;
+    Unit1: TMenuItem;
+    Pembelian1: TMenuItem;
+    Penjualan1: TMenuItem;
+    ReportPenjualan1: TMenuItem;
+    ReportPembelian1: TMenuItem;
+    StatusBar1: TStatusBar;
+    StatusBar2: TStatusBar;
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  frmMain: TfrmMain;
+
+implementation
+
+{$R *.dfm}
+
+end.

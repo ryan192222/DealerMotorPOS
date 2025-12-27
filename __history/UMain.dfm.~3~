@@ -1,0 +1,82 @@
+object frmMain: TfrmMain
+  Left = 0
+  Top = 0
+  Caption = 'Point of sale (POS)'
+  ClientHeight = 412
+  ClientWidth = 722
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  Menu = MainMenu1
+  OldCreateOrder = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  object StatusBar1: TStatusBar
+    Left = 0
+    Top = 393
+    Width = 722
+    Height = 19
+    Panels = <>
+    ExplicitLeft = 136
+    ExplicitTop = 32
+    ExplicitWidth = 0
+  end
+  object StatusBar2: TStatusBar
+    Left = 0
+    Top = 374
+    Width = 722
+    Height = 19
+    Panels = <
+      item
+        Width = 200
+      end
+      item
+        Width = 700
+      end
+      item
+        Width = 300
+      end>
+    ExplicitLeft = 8
+    ExplicitTop = 294
+  end
+  object MainMenu1: TMainMenu
+    Left = 472
+    Top = 112
+    object MasterData1: TMenuItem
+      Caption = 'Master Data'
+      object Barang1: TMenuItem
+        Caption = '&Barang'
+      end
+      object Supplier1: TMenuItem
+        Caption = '&Supplier'
+      end
+      object Customer1: TMenuItem
+        Caption = '&Customer'
+      end
+      object Unit1: TMenuItem
+        Caption = '&Unit'
+      end
+    end
+    object ransaksiData1: TMenuItem
+      Caption = 'Transaksi Data'
+      object Pembelian1: TMenuItem
+        Caption = '&Pembelian'
+      end
+      object Penjualan1: TMenuItem
+        Caption = '&Penjualan'
+      end
+    end
+    object Reporting1: TMenuItem
+      Caption = 'Reporting'
+      object ReportPenjualan1: TMenuItem
+        Caption = 'Report Penjualan'
+      end
+      object ReportPembelian1: TMenuItem
+        Caption = 'Report Pembelian'
+      end
+    end
+  end
+end
